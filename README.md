@@ -1,11 +1,11 @@
-*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚
+# *ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚
 
-Soy .✦ ݁˖ Estrella͙͘͡ ★ de MarIA .✦ ݁˖
+# Soy .✦ ݁˖ Estrella͙͘͡ ★ de MarIA .✦ ݁˖
 
-⚞`⎚⩊⎚´⚟
+# ⚞`⎚⩊⎚´⚟
 
-ai am the junterrrR 
-       - Sova from Valorant (*・∀-)☆
+## ai am the junterrrR 
+##       - Sova from Valorant (*・∀-)☆
 
 
-Mi novio eml-rdz y yo ☆(*^о^) =(^-^*)☆
+# Mi novio eml-rdz y yo ☆(*^о^) =(^-^*)☆
