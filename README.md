@@ -1,8 +1,16 @@
-\<p align="center">   \<img src="./banner.webp" width="100%" alt="Estrella de MarIA"/> \</p>
+# Estrella de MarIA
 
-\<p align="center">   \<i>Ingeniería en Computación · Facultad de Ingeniería · UNAM\</i> \</p>
+<p align="center">
+  <img src="./banner.webp" width="100%" alt="Estrella de MarIA"/>
+</p>
 
-\<p align="center">   ☆ · · · · · · · · · · · · · · · · · · ☆ \</p>
+<p align="center">
+  <i>Ingeniería en Computación · Facultad de Ingeniería · UNAM</i>
+</p>
+
+<p align="center">
+  ☆ · · · · · · · · · · · · · · · · · · ☆
+</p>
 
 ### Áreas de conocimiento e interés
 
@@ -16,14 +24,26 @@
 
 ### Tecnologías
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,django,html,css,git,linux](https://skillicons.dev/icons?i=python,django,html,css,git,linux)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,git,linux" />
+</p>
 
-\<p align="center">   \<code>Python · Django · SQL · Git\</code> \</p>
+<p align="center">
+  <code>Python · Django · SQL · Git</code>
+</p>
 
-\<p align="center">   ☆ · · · · · · · · · · · · · · · · · · ☆ \</p>
+<p align="center">
+  ☆ · · · · · · · · · · · · · · · · · · ☆
+</p>
 
-- Mi novio es @emi-rdz \:D si me contratan también a él ☆(*^о^) =(^-^*)☆
+- Mi novio es @emi-rdz :D si me contratan, también a él 
 
-\<p align="center">   /\\\_/\   \<br/>   ( o.o )   \<br/>   > ^ < \</p>
-\</p>
+<p align="center">
+  /\_/\
+  <br/>
+  ( o.o )
+  <br/>
+  > ^ <
+</p>
 
+</p>
