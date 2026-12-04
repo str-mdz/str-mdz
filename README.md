@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.webp" width="100%" alt="Estrella de MarIA"/>
+  <img src="./banner.gif" width="100%" alt="Estrella de MarIA"/>
 </p>
 
 <p align="center">
