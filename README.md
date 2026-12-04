@@ -36,4 +36,7 @@
   > ^ <
 </p>
 
+
+[![Explorar](https://img.shields.io/badge/☆_LINKEDIN-312E45?style=for-the-badge&logo=github&logoColor=E9D5FF)](https://www.linkedin.com/in/estrella-de-maria-mendoza-camacho-a4241721a/)
+
 </p>
