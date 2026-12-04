@@ -26,7 +26,7 @@
   ☆ · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·☆
 </p>
 
-- Mi novio es @emi-rdz :D si me contratan, también a él 
+- Mi novio es @eml-rdz :D si me contratan, también a él 
 
 <p align="center">
   /\_/\
